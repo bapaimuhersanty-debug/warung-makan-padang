@@ -1,0 +1,418 @@
+/* =========================================================
+   WARUNG NASI PADANG MAK AYI - STYLESHEET UTAMA (DESKTOP)
+   Palet Warna: Rendang Marun, Emas Gulai, Hijau Daun Pisang,
+                & Hitam Tinta Logo Minang
+   Siap Upload GitHub Pages (Satu Tingkatan Folder)
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #7c2419;        /* Merah Cokelat Rendang */
+  --primary-dark: #54160e;   /* Rendang Pekat */
+  --accent: #d89624;         /* Emas Kunyit Gulai */
+  --accent-light: #fdf4e3;   /* Krem Emas Hangat */
+  --leaf: #2e5d28;           /* Hijau Daun Pisang */
+  --leaf-light: #edf5ec;
+  --ink: #1e1b18;            /* Hitam Tinta Logo Mak Ayi */
+  --bg-page: #faf6f0;        /* Krem Hangat Bersih */
+  --bg-card: #ffffff;
+  --text-muted: #59504a;
+  --border-color: #e4dacb;
+  --shadow-sm: 0 4px 12px rgba(30, 27, 24, 0.06);
+  --shadow-md: 0 10px 26px rgba(30, 27, 24, 0.11);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--ink);
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==================== HEADER & NAVIGASI ==================== */
+header {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #ffffff;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 4px solid var(--accent);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand img {
+  width: 66px;
+  height: 66px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+.brand-text h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+}
+
+.brand-text span {
+  font-size: 0.82rem;
+  color: #fae3b4;
+  font-weight: 500;
+  display: block;
+  margin-top: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: var(--accent);
+}
+
+nav a.active {
+  background-color: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ==================== KONTEN UTAMA ==================== */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+
+/* Hero Banner */
+.hero {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 38px 34px;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  border-left: 6px solid var(--primary);
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: var(--leaf-light);
+  color: var(--leaf);
+  border: 1px solid #c5dec2;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.05rem;
+  color: var(--primary);
+  margin-bottom: 14px;
+  line-height: 1.25;
+}
+
+.hero p {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  font-size: 1.02rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  border: 2px solid var(--border-color);
+}
+
+/* Tombol / CTA */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--primary);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 11px 22px;
+  border-radius: 8px;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--ink);
+}
+
+.btn-accent:hover {
+  background-color: #c28217;
+}
+
+/* Judul Section */
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  background-color: var(--accent);
+  border-radius: 2px;
+  margin-top: 6px;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 26px;
+  font-size: 0.98rem;
+}
+
+/* ==================== KARTU MENU ==================== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.menu-grid.menu-grid-4 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+figure.menu-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+figure.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+figure.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+figure.menu-card figcaption {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+figure.menu-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.28rem;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+figure.menu-card p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
+.price-badge {
+  display: inline-block;
+  background-color: var(--accent-light);
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid #eed6a3;
+  align-self: flex-start;
+}
+
+/* ==================== VIDEO & MAPS ==================== */
+.media-box {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  margin-top: 24px;
+}
+
+.media-box h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--primary);
+  font-size: 1.32rem;
+  margin-bottom: 6px;
+}
+
+.responsive-embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-top: 14px;
+  border: 1px solid var(--border-color);
+}
+
+.responsive-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==================== KONTAK GRID ==================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 24px;
+  margin-top: 20px;
+  align-items: start;
+}
+
+.contact-grid .media-box {
+  margin-top: 0;
+}
+
+.contact-info {
+  background-color: var(--bg-card);
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--leaf);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-info h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--primary);
+  margin-bottom: 14px;
+  font-size: 1.32rem;
+}
+
+.contact-list {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.contact-list li {
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--border-color);
+  font-size: 0.96rem;
+}
+
+.contact-list li:last-child {
+  border-bottom: none;
+}
+
+.closing-note {
+  background-color: var(--accent-light);
+  border: 1px solid #eed6a3;
+  border-left: 5px solid var(--accent);
+  color: var(--ink);
+  padding: 18px 24px;
+  border-radius: var(--radius);
+  text-align: center;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+  background-color: var(--ink);
+  color: #e6dfd5;
+  text-align: center;
+  padding: 22px 20px;
+  font-size: 0.9rem;
+  border-top: 4px solid var(--accent);
+}
